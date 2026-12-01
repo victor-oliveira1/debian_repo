@@ -20,15 +20,15 @@ Description: Simple and fast X clipboard manager written in C
  resource footprint.
 
 Package: filebrowser-quantum
-Version: 2.1.6-beta
+Version: 2.2.0-beta
 Architecture: armhf
 Maintainer: Victor Oliveira <victor.oliveira@gmx.com>
-Installed-Size: 21236
-Filename: ./deb/filebrowser-quantum_2.1.6-beta_armhf.deb
-Size: 20962260
-MD5sum: 90e99c26016982d786b08b500d135d18
-SHA1: bfa8d1d9db633ac52ead1e41452e5e023fe69384
-SHA256: 55a5f231f9f62a8accae1ad9a0b62239cbf36f89dbaf66c268ee8cbb4b335d1e
+Installed-Size: 17389
+Filename: ./deb/filebrowser-quantum_2.2.0-beta_armhf.deb
+Size: 17734172
+MD5sum: c5aa17212a1eaa2902c66c795c524439
+SHA1: b2e68a2e0520584ccd33d69d3f3552f2db5e1306
+SHA256: 0cd08bce2999c7ff5203917005e9145ee944db7aa8fc419e2378f45260b751c7
 Section: utils
 Priority: optional
 Multi-Arch: foreign
