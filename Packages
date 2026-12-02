@@ -38,15 +38,15 @@ Description: Web-based file manager (Quantum fork)
  uploading, editing, previewing, user management, and custom commands execution.
 
 Package: mediamtx
-Version: 1.21.4
+Version: 1.22.0
 Architecture: armhf
 Maintainer: Victor Oliveira <victor.oliveira@gmx.com>
-Installed-Size: 63981
-Filename: ./deb/mediamtx_1.21.4_armhf.deb
-Size: 24656728
-MD5sum: 00059dabb3924b7ee73cad1e00b76018
-SHA1: a1cf09fdb90094f61261c439566d0e1af3d74a47
-SHA256: 219c76d344a203a97b0df11e060e125f682b52332fae7bf669090af5918ab476
+Installed-Size: 64348
+Filename: ./deb/mediamtx_1.22.0_armhf.deb
+Size: 24821232
+MD5sum: 1ecca1354a77cb8501fdc1b01cf5d1be
+SHA1: dced98e0111b6bd278cc33c2bf7b6b8d144be9e3
+SHA256: 2f0e904babdedb5eefad436cb7d8c83bffa781075499e864f5b602611902afca
 Section: net
 Priority: optional
 Multi-Arch: foreign
