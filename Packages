@@ -1,13 +1,13 @@
 Package: clipsim
-Version: 0.0~git20261129.4935c83-1
+Version: 0.0~git20261206.db977da-1
 Architecture: amd64
 Maintainer: Victor Oliveira <victor.oliveira@gmx.com>
 Installed-Size: 1069
-Filename: ./deb/clipsim_0.0~git20261129.4935c83-1_amd64.deb
-Size: 341328
-MD5sum: 6876685dbde36d8e402784c57a273681
-SHA1: 3bce48f09177abd64cb89b6bcb9dd643bd25c873
-SHA256: 2ad4416550c130a67ae45b0899470fc7edf1fcea7e80897092f0593a174f1e97
+Filename: ./deb/clipsim_0.0~git20261206.db977da-1_amd64.deb
+Size: 341372
+MD5sum: df8dd89a18201738d1618270e93f6bb7
+SHA1: 213916b3682681acc67870a3e84636566e687634
+SHA256: 0026265fd1cb8b9568f7d7b245c83b1c89bc16105ec4cad94029b0848f4605cd
 Section: net
 Priority: optional
 Multi-Arch: foreign
@@ -89,16 +89,16 @@ Description: pcloudcc-lneely is an independent fork of the inactive pcloudcom/co
  It's used to mount pCloud folder as a local directory.
 
 Package: sofka
-Version: 0.42.0
+Version: 0.42.1
 Architecture: amd64
 Maintainer: Sofka contributors <nklmilojevic@users.noreply.github.com>
-Installed-Size: 39539
+Installed-Size: 39527
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), ca-certificates
-Filename: ./deb/sofka_0.42.0_amd64.deb
-Size: 14020526
-MD5sum: 2ab2af9fc60f1583f2d5de999b77b4a2
-SHA1: f8493749cdb0ee1965964657a7ce120694c2b322
-SHA256: 2afb3121d8658ba9643f9d37a2b5b27504ed629a4b45d04cb3afa326f919cae7
+Filename: ./deb/sofka_0.42.1_amd64.deb
+Size: 14022730
+MD5sum: abfcb103655479e03dbbd873e86a7cfc
+SHA1: 972c372cc544a5fc98bb55b6e39882ab4b0f3745
+SHA256: 1aa2db062d09c43a99296ac28d4b505b55223ff0fc36b58e5c6ae3e4e3047ef3
 Section: utils
 Priority: optional
 Homepage: https://github.com/nklmilojevic/sofka
