@@ -89,16 +89,16 @@ Description: pcloudcc-lneely is an independent fork of the inactive pcloudcom/co
  It's used to mount pCloud folder as a local directory.
 
 Package: sofka
-Version: 0.43.0
+Version: 0.44.1
 Architecture: amd64
 Maintainer: Sofka contributors <nklmilojevic@users.noreply.github.com>
-Installed-Size: 39666
+Installed-Size: 39689
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 4.2), ca-certificates
-Filename: ./deb/sofka_0.43.0_amd64.deb
-Size: 14067530
-MD5sum: 3b0f8f2eaf0501f1a8401b93e83cbc9a
-SHA1: 541269b80dc2f1c585da21e81f16453ecc7bef15
-SHA256: 583d853af0909b8f9b6e5f97982814aef1db79548228af4c208310ac97e7990c
+Filename: ./deb/sofka_0.44.1_amd64.deb
+Size: 14076292
+MD5sum: d943263d9388af24632b047ac0262df0
+SHA1: 0fe5ae99f1603fb3bfcd0c7c6d49f4a22cfa8eba
+SHA256: c5e88ce74aab207013bea5f1903958dd97cfe054d853d1447c7512f15bdb03bc
 Section: utils
 Priority: optional
 Homepage: https://github.com/nklmilojevic/sofka
