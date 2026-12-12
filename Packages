@@ -54,15 +54,15 @@ Description: MediaMTX is a real-time media server and media proxy that
  allows to publish, read, and proxy live video and audio streams.
 
 Package: nchat
-Version: 5.20.39
+Version: 5.21.36
 Architecture: amd64
 Maintainer: Victor Oliveira <victor.oliveira@gmx.com>
-Installed-Size: 40268
-Filename: ./deb/nchat_5.20.39_amd64.deb
-Size: 10729792
-MD5sum: dd71cf8e9b2fec7dd2014ad495aced3c
-SHA1: d37badbd2d45e11bd0e467b424907fef9b8ffe81
-SHA256: 786cd6896da75034da0a4189eabb84c1d07c227166494aaec74a555b687bcb47
+Installed-Size: 40926
+Filename: ./deb/nchat_5.21.36_amd64.deb
+Size: 10884064
+MD5sum: 1ed44d146df7ff7f6d71a9f66bc565ad
+SHA1: e7d16fe751019b099de97e0763dca3bafe2fe63e
+SHA256: 638e6636bf8a1fcef9ba443321daea9f23b3f5ea148cd95e32f021535ae2cc31
 Section: net
 Priority: optional
 Multi-Arch: foreign
