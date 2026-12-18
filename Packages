@@ -1,13 +1,13 @@
 Package: clipsim
-Version: 0.0~git20261216.60cb22f-1
+Version: 0.0~git20261218.39310c1-1
 Architecture: amd64
 Maintainer: Victor Oliveira <victor.oliveira@gmx.com>
-Installed-Size: 1069
-Filename: ./deb/clipsim_0.0~git20261216.60cb22f-1_amd64.deb
-Size: 341084
-MD5sum: dabdc9ccb81ef540ce0e5d3c34f87592
-SHA1: 0732709115f9e92f8a42cdb87dfbbb3dce51b218
-SHA256: a574163514a3fb3863b6c19bd5e02e06b27b1f36f06b37cbf0e4a10c9d32c84b
+Installed-Size: 1070
+Filename: ./deb/clipsim_0.0~git20261218.39310c1-1_amd64.deb
+Size: 341020
+MD5sum: fecf43f8191142bb310d4a3542f51d7a
+SHA1: 8887fdb5130226166cc5855133b3e350aff30f70
+SHA256: a205dc0c3cbda0d32f624999572c9c85c760c5b4f1a9d30ea095466e17813c07
 Section: net
 Priority: optional
 Multi-Arch: foreign
