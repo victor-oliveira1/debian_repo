@@ -1,13 +1,13 @@
 Package: clipsim
-Version: 0.0~git20261219.7d3992c-1
+Version: 0.0~git20261222.cb9e0bb-1
 Architecture: amd64
 Maintainer: Victor Oliveira <victor.oliveira@gmx.com>
 Installed-Size: 1071
-Filename: ./deb/clipsim_0.0~git20261219.7d3992c-1_amd64.deb
-Size: 341728
-MD5sum: 2c4df237a7f08dfd1bd2444b31ad0630
-SHA1: 27f4503c63ab48131323264146d7aa7f07ade215
-SHA256: 506305cd9ea6a120e7551768b8211c4c12b1e42c2f472bc7795fa3eceaba6340
+Filename: ./deb/clipsim_0.0~git20261222.cb9e0bb-1_amd64.deb
+Size: 342376
+MD5sum: 26604eb6fe2176f4527d9d3858c031cc
+SHA1: ad4c53229481e67e116f17c8e3e642fc578f00fb
+SHA256: b5a71308c7821d8eb1707bbf56c47b38357f27d447b74d90906e8986b4039fb1
 Section: net
 Priority: optional
 Multi-Arch: foreign
@@ -38,15 +38,15 @@ Description: Web-based file manager (Quantum fork)
  uploading, editing, previewing, user management, and custom commands execution.
 
 Package: mediamtx
-Version: 1.22.1
+Version: 1.23.0
 Architecture: armhf
 Maintainer: Victor Oliveira <victor.oliveira@gmx.com>
-Installed-Size: 64348
-Filename: ./deb/mediamtx_1.22.1_armhf.deb
-Size: 24821124
-MD5sum: dff8c8ca4b9883651046389c0bf7795f
-SHA1: bdd5720a4ee7162740b200bcf17e68f9c8e64a03
-SHA256: 11fa629885ca1070fb144db30781c3d0eb658fd24a4d600b3b44bbf9c00b29c9
+Installed-Size: 65372
+Filename: ./deb/mediamtx_1.23.0_armhf.deb
+Size: 25373856
+MD5sum: 11e3f2bef377abca524fbb14f58e34fe
+SHA1: 422936e70ddc65ce9811904cc8622b12e4aee65c
+SHA256: 59a8ef41ec1ea86726648e79fb91a561eaee7036a2015b8a893e4304d0f7f2a0
 Section: net
 Priority: optional
 Multi-Arch: foreign
